@@ -1,0 +1,63 @@
+[
+  {
+    "type": "Note",
+    "status": "youtube",
+    "id": "043fa66d-25f3-41e0-8e23-b65e53577b8a",
+    "summary": "fulfilling my childhood dream",
+    "duration": 33,
+    "channel": "Linus Tech Tips",
+    "date": "2025-12-25",
+    "locator": "SEiVksnc04M",
+    "thumbnail": "https://i.ytimg.com/vi/SEiVksnc04M/sd2.jpg?sqp=-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKBQwDw==&rs=AOn4CLCdVAflP4GhLuKlTqUucIvuc26s9g",
+    "watched": false,
+    "tags": ["content", "inbox"],
+    "file": "/home/ylan/workspaces/repos/github/YlanAllouche/dashboard-md/share/notes/videos/043fa66d-25f3-41e0-8e23-b65e53577b8a.md",
+    "line": 1
+  },
+  {
+    "type": "Note",
+    "status": "youtube",
+    "id": "192b22ca-d86a-46a0-9ef0-0e704ae51f73",
+    "summary": "The World's Most Important Machine",
+    "duration": 3300,
+    "channel": "Veritasium",
+    "date": "2025-12-31",
+    "locator": "MiUHjLxm3V0",
+    "thumbnail": "https://i.ytimg.com/vi_webp/MiUHjLxm3V0/maxresdefault.webp",
+    "watched": false,
+    "tags": ["documentary"],
+    "file": "/home/ylan/workspaces/repos/github/YlanAllouche/dashboard-md/share/notes/videos/192b22ca-d86a-46a0-9ef0-0e704ae51f73.md",
+    "line": 1
+  },
+  {
+    "type": "Note",
+    "status": "youtube",
+    "id": "847e10dc-f985-42ea-8496-581e6dd0b547",
+    "summary": "This Should've Been Great - Ford Bronco Heritage Review",
+    "duration": 799,
+    "channel": "Zip Tie Tuning",
+    "date": "2025-12-12",
+    "locator": "KhY8XyJASAc",
+    "thumbnail": "https://i.ytimg.com/vi/KhY8XyJASAc/maxresdefault.jpg",
+    "watched": false,
+    "tags": ["inbox", "documentary", "car"],
+    "file": "/home/ylan/workspaces/repos/github/YlanAllouche/dashboard-md/share/notes/videos/847e10dc-f985-42ea-8496-581e6dd0b547.md",
+    "line": 1
+  },
+  {
+    "type": "Note",
+    "status": "youtube",
+    "id": "ba7b04b1-8549-40fc-a1ce-e24df4f3ba27",
+    "summary": "What GPU is the BEST for Linux Gaming?",
+    "duration": 655,
+    "channel": "Linus Tech Tips",
+    "date": "2026-01-24",
+    "locator": "u8Xyx2L4Nlg",
+    "thumbnail": "https://i.ytimg.com/vi_webp/u8Xyx2L4Nlg/maxresdefault.webp",
+    "watched": false,
+    "tags": ["inbox", "documentary"],
+    "file": "/home/ylan/workspaces/repos/github/YlanAllouche/dashboard-md/share/notes/videos/ba7b04b1-8549-40fc-a1ce-e24df4f3ba27.md",
+    "line": 1
+  }
+]
+

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "8c185751-4ead-4e91-aca9-3cc5bd988273",
+    "file": "/home/ylan/share/example/notes/record/reference/fleeting/css-notes.md",
+    "summary": "CSS Grid Layout - Modern layout techniques for responsive design [description:: Focus on grid-template-areas and auto-fit] [active:: true]",
+    "title": "CSS Grid Layout",
+    "workspace": "",
+    "class": "frontend",
+    "status": "active",
+    "description": "Focus on grid-template-areas and auto-fit",
+    "active": true,
+    "focus": false,
+    "line": 5,
+    "type": "note"
+  },
+  {
+    "id": "2bb1401b-b692-4f84-9020-13e8391de0c3",
+    "file": "/home/ylan/share/example/notes/record/reference/fleeting/python-notes.md",
+    "summary": "Python Asyncio - Async programming patterns and best practices [description:: Event loops, coroutines, and async/await syntax] [active:: true] [focus:: true]",
+    "title": "Python Asyncio",
+    "workspace": "",
+    "class": "backend",
+    "status": "active",
+    "description": "Event loops, coroutines, and async/await syntax",
+    "active": true,
+    "focus": true,
+    "line": 12,
+    "type": "note"
+  }
+]

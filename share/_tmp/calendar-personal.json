@@ -1,0 +1,108 @@
+[
+  {
+    "id": "9aa206d7-a8df-4c8d-9f37-2ffe8f8a827e",
+    "file": "/home/ylan/share/example/notes/journals/journal/personal-events.md",
+    "summary": "Coffee with Sarah [scheduled:: 2025-01-31T09:00] [location:: Blue Bottle Coffee]",
+    "title": "Coffee with Sarah",
+    "scheduled": "2025-01-31T09:00",
+    "location": "Blue Bottle Coffee",
+    "status": "note",
+    "description": "Catch up about her new job and project ideas",
+    "attendees": [
+      "sarah@gmail.com"
+    ],
+    "line": 5,
+    "type": "calendar"
+  },
+  {
+    "id": "dd87c92f-bc4f-4864-b804-f377503361bc",
+    "file": "/home/ylan/share/example/notes/journals/journal/personal-events.md",
+    "summary": "Concert: The Weekend [scheduled:: 2025-02-08T20:00] [location:: Madison Square Garden]",
+    "title": "Concert: The Weekend",
+    "scheduled": "2025-02-08T20:00",
+    "location": "Madison Square Garden",
+    "status": "*",
+    "description": "Excited! Front row tickets booked last year",
+    "attendees": [
+      "mike@email.com",
+      "jess@email.com"
+    ],
+    "line": 18,
+    "type": "calendar"
+  },
+  {
+    "id": "8cea75a3-e408-45cd-ac5b-eeb5f52e56dc",
+    "file": "/home/ylan/share/example/notes/journals/journal/personal-events.md",
+    "summary": "Book club meeting [scheduled:: 2025-02-12T19:00] [location:: Central Library]",
+    "title": "Book club meeting",
+    "scheduled": "2025-02-12T19:00",
+    "location": "Central Library",
+    "status": "bookmark",
+    "description": "Discussing 'Project Hail Mary' this month",
+    "attendees": [
+      "bookclub@groups.io"
+    ],
+    "line": 32,
+    "type": "calendar"
+  },
+  {
+    "id": "b5da4a15-7247-4240-b457-1da11ca6d6a9",
+    "file": "/home/ylan/share/example/notes/journals/journal/personal-events.md",
+    "summary": "Hiking trip to Mount Tamalpais [scheduled:: 2025-02-15T08:00]",
+    "title": "Hiking trip to Mount Tamalpais",
+    "scheduled": "2025-02-15T08:00",
+    "location": "Mount Tamalpais State Park",
+    "status": "x",
+    "description": "8-mile trail with scenic viewpoints",
+    "attendees": [
+      "alex@email.com",
+      "sam@email.com"
+    ],
+    "line": 47,
+    "type": "calendar"
+  },
+  {
+    "id": "05a5f419-7368-4fd8-b870-06408959c208",
+    "file": "/home/ylan/share/example/notes/journals/journal/personal-events.md",
+    "summary": "Doctor appointment - annual checkup [scheduled:: 2025-02-20T10:30]",
+    "title": "Doctor appointment - annual checkup",
+    "scheduled": "2025-02-20T10:30",
+    "location": "Dr. Johnson's Clinic",
+    "status": "pending",
+    "description": "Bring blood work results from last week",
+    "attendees": [],
+    "line": 62,
+    "type": "calendar"
+  },
+  {
+    "id": "cb188e69-4fce-462f-aa5b-9f19148b5b1a",
+    "file": "/home/ylan/share/example/notes/journals/journal/personal-events.md",
+    "summary": "Volunteer at food bank [scheduled:: 2025-02-22T13:00]",
+    "title": "Volunteer at food bank",
+    "scheduled": "2025-02-22T13:00",
+    "location": "Community Food Bank",
+    "status": "active",
+    "description": "Monthly volunteer shift - sorting and packing",
+    "attendees": [
+      "volunteers@foodbank.org"
+    ],
+    "line": 78,
+    "type": "calendar"
+  },
+  {
+    "id": "2086d443-15e2-4251-8b62-f68c5096a616",
+    "file": "/home/ylan/share/example/notes/journals/journal/personal-events.md",
+    "summary": "Birthday dinner for Tom [scheduled:: 2025-02-25T19:30] [location:: Italian Restaurant]",
+    "title": "Birthday dinner for Tom",
+    "scheduled": "2025-02-25T19:30",
+    "location": "Italian Restaurant",
+    "status": "*",
+    "description": "Celebrating Tom's 30th birthday with friends",
+    "attendees": [
+      "tom@email.com",
+      "friends@group.com"
+    ],
+    "line": 95,
+    "type": "calendar"
+  }
+]

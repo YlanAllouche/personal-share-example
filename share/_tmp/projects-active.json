@@ -1,0 +1,19 @@
+[
+  {
+    "id": "7e7aee94-6a88-40dc-96c3-16375f1fcd34",
+    "file": "/home/ylan/share/example/notes/action/projects/dashboard.md",
+    "summary": "Dashboard UI Redesign - Complete overhaul of the main dashboard interface with modern design system",
+    "title": "Dashboard UI Redesign",
+    "workspace": "/home/ylan/share/example/workspaces/dashboard-md",
+    "class": "web-app",
+    "status": "project",
+    "progress": 65,
+    "due_date": "2025-02-15",
+    "description": "Implementing a cohesive design system with focus on accessibility and performance",
+    "active": true,
+    "focus": true,
+    "line": 0,
+    "type": "project"
+  }
+]
+

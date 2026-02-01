@@ -1,0 +1,35 @@
+[
+  {
+    "id": "63342b3e-35e0-43eb-a8f4-e1d0c96a58b5",
+    "file": "/home/ylan/share/example/notes/action/projects/api-gateway.md",
+    "summary": "API Gateway - Building centralized routing and authentication layer for microservices",
+    "title": "API Gateway",
+    "workspace": "/home/ylan/share/example/workspaces/api-gateway",
+    "class": "backend",
+    "status": "current",
+    "progress": 40,
+    "due_date": "2025-03-01",
+    "description": "Implement rate limiting, request routing, and JWT authentication",
+    "active": true,
+    "focus": false,
+    "line": 0,
+    "type": "note"
+  },
+  {
+    "id": "90ae18de-f1e8-4147-903f-34655ccf0514",
+    "file": "/home/ylan/share/example/notes/action/projects/home-automation.md",
+    "summary": "Home Automation System - IoT setup for smart home control and monitoring",
+    "title": "Home Automation System",
+    "workspace": "/home/ylan/share/example/workspaces/home-automation",
+    "class": "iot",
+    "status": "project",
+    "progress": 80,
+    "due_date": "2025-01-31",
+    "description": "Raspberry Pi based control system with MQTT and Node-RED",
+    "active": true,
+    "focus": true,
+    "line": 0,
+    "type": "project"
+  }
+]
+

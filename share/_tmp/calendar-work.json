@@ -1,0 +1,106 @@
+[
+  {
+    "id": "ae9be8aa-7d49-4c1b-a7a9-f230144e13d5",
+    "file": "/home/ylan/share/example/notes/journals/journal/work-events.md",
+    "summary": "Team standup meeting with backend team [scheduled:: 2025-01-30T10:00] [location:: Zoom Room A]",
+    "title": "Team standup meeting with backend team",
+    "scheduled": "2025-01-30T10:00",
+    "location": "Zoom Room A",
+    "status": "x",
+    "description": "Weekly sync to discuss sprint progress and blockers",
+    "attendees": [
+      "alice@company.com",
+      "bob@company.com",
+      "charlie@company.com"
+    ],
+    "line": 42,
+    "type": "calendar"
+  },
+  {
+    "id": "ef999522-05f5-4886-a35b-c9e8f52663ab",
+    "file": "/home/ylan/share/example/notes/journals/journal/work-events.md",
+    "summary": "Code review: Dashboard refactoring PR #234 [scheduled:: 2025-01-30T14:00] [location:: GitHub]",
+    "title": "Code review: Dashboard refactoring PR #234",
+    "scheduled": "2025-01-30T14:00",
+    "location": "GitHub",
+    "status": "pending",
+    "description": "Review and provide feedback on the new dashboard architecture",
+    "attendees": [
+      "dev-team@company.com"
+    ],
+    "line": 87,
+    "type": "calendar"
+  },
+  {
+    "id": "aedfd3b5-a004-4235-9611-3ea2c4ff7b17",
+    "file": "/home/ylan/share/example/notes/journals/journal/work-events.md",
+    "summary": "Gym workout session [scheduled:: 2025-01-30T18:00] [location:: FitLife Gym]",
+    "title": "Gym workout session",
+    "scheduled": "2025-01-30T18:00",
+    "location": "FitLife Gym",
+    "status": "active",
+    "description": "Leg day - squats, lunges, deadlifts",
+    "attendees": [],
+    "line": 134,
+    "type": "calendar"
+  },
+  {
+    "id": "537c21c2-b55e-4f88-abce-d394b9f3f953",
+    "file": "/home/ylan/share/example/notes/journals/journal/work-events.md",
+    "summary": "Family dinner with parents [scheduled:: 2025-02-01T19:00] [location:: Olive Garden]",
+    "title": "Family dinner with parents",
+    "scheduled": "2025-02-01T19:00",
+    "location": "Olive Garden",
+    "status": "*",
+    "description": "Monthly family dinner to catch up",
+    "attendees": [
+      "mom@family.com",
+      "dad@family.com"
+    ],
+    "line": 156,
+    "type": "calendar"
+  },
+  {
+    "id": "8c185751-4ead-4e91-aca9-3cc5bd988273",
+    "file": "/home/ylan/share/example/notes/journals/journal/work-events.md",
+    "summary": "Dentist appointment [scheduled:: 2025-02-03T15:30]",
+    "title": "Dentist appointment",
+    "scheduled": "2025-02-03T15:30",
+    "location": "Downtown Dental Clinic",
+    "status": "pending",
+    "description": "Regular checkup and cleaning",
+    "attendees": [],
+    "line": 189,
+    "type": "calendar"
+  },
+  {
+    "id": "2bb1401b-b692-4f84-9020-13e8391de0c3",
+    "file": "/home/ylan/share/example/notes/journals/journal/work-events.md",
+    "summary": "Tech talk: Microservices at Scale [scheduled:: 2025-02-05T16:00] [location:: Company Auditorium]",
+    "title": "Tech talk: Microservices at Scale",
+    "scheduled": "2025-02-05T16:00",
+    "location": "Company Auditorium",
+    "status": "bookmark",
+    "description": "Guest speaker from CloudNative sharing production experiences",
+    "attendees": [
+      "engineering@company.com"
+    ],
+    "line": 212,
+    "type": "calendar"
+  },
+  {
+    "id": "da1c1fcc-eacc-4385-908d-2e354bc15a8c",
+    "file": "/home/ylan/share/example/notes/journals/journal/work-events.md",
+    "summary": "Weekly retrospective meeting [scheduled:: 2025-02-07T11:00] [location:: Conference Room B]",
+    "title": "Weekly retrospective meeting",
+    "scheduled": "2025-02-07T11:00",
+    "location": "Conference Room B",
+    "status": "active",
+    "description": "Sprint retrospective to discuss what went well and improvements",
+    "attendees": [
+      "team@company.com"
+    ],
+    "line": 245,
+    "type": "calendar"
+  }
+]

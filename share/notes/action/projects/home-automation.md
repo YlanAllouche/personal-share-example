@@ -15,7 +15,7 @@ active: true
 focus: true
 topic: []
 children: []
-
+---
 
 - [x] Set up MQTT broker [tag:: progress] [completion:: 2025-01-15]
     - Configure Mosquitto with authentication

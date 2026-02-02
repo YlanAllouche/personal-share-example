@@ -15,6 +15,7 @@ active: true
 focus: false
 topic: []
 children: []
+---
 
 
 - [ ] Complete deep learning fundamentals module [date:: 2025-02-15] [class:: learning] [active:: true]

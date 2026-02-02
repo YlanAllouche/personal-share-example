@@ -15,7 +15,7 @@ active: true
 focus: false
 topic: []
 children: []
-
+---
 
 - [x] Setup project structure [tag:: progress] [class:: work] [completion:: 2025-02-01]
     - Configure build tools and folder organization

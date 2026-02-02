@@ -87,11 +87,9 @@ async function marshal(tp, name, data) {
         }
       }
       const focus = uriTagMaker(row.id, "focus", row.tags);
-      const entertain = uriTagMaker(row.id, "entertain", row.tags);
       const tv = uriTagMaker(row.id, "tv", row.tags);
       const walk = uriTagMaker(row.id, "walk", row.tags);
-      const bed = uriTagMaker(row.id, "bed", row.tags);
-      const tech = uriTagMaker(row.id, "tech", row.tags);
+      // NOTE: Add as many tags to toggle as you want here
 
       listItems.push(`\t- ${focus} ${entertain} ${tv} ${walk} ${bed} ${tech}`);
     }
@@ -121,7 +119,7 @@ async function marshal(tp, name, data) {
     return listItems.join("\n"); // Join the list items for each row
   });
 
-  const listString = processedData.join("\n- "); // Join all row's list items with "- " for the list structure.  This is the main change from your original code.  We're building the markdown string directly.
+  const listString = processedData.join("\n- ");
 
   await tp.app.vault.adapter.write(
     "_tmp/" + name + ".md",
